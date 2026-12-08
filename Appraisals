@@ -17,3 +17,7 @@ end
 appraise 'grape-4.0' do
   gem 'grape', '~> 4.0.0'
 end
+
+appraise 'grape-4.1' do
+  gem 'grape', '~> 4.1.0'
+end
