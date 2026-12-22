@@ -1,6 +1,6 @@
 ### next
 
-* TODO: Replace this bullet point with an actual description of a change.
+* Added Grape 4.2 support (#48)
 
 ### 3.19.0 (8 December 2026)
 
