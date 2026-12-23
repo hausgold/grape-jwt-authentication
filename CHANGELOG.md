@@ -1,6 +1,10 @@
 ### next
 
-* Added Grape 4.3 support (#49)
+* TODO: Replace this bullet point with an actual description of a change.
+
+### 3.21.0 (23 December 2026)
+
+* Added Grape 4.3 support ([#49](https://github.com/hausgold/grape-jwt-authentication/pull/49))
 
 ### 3.20.0 (22 December 2026)
 
