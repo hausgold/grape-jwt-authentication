@@ -1,6 +1,10 @@
 ### next
 
-* Upgraded the `webmock` gem to 6.0 and the `vcr` gem to 6.4 (#50)
+* TODO: Replace this bullet point with an actual description of a change.
+
+### 3.22.0 (26 December 2026)
+
+* Upgraded the `webmock` gem to 6.0 and the `vcr` gem to 6.4 ([#50](https://github.com/hausgold/grape-jwt-authentication/pull/50))
 
 ### 3.21.0 (23 December 2026)
 
