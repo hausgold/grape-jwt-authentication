@@ -1,6 +1,10 @@
 ### next
 
-* Added Ruby 4.1 support (#51)
+* TODO: Replace this bullet point with an actual description of a change.
+
+### 3.23.0 (28 December 2026)
+
+* Added Ruby 4.1 support ([#51](https://github.com/hausgold/grape-jwt-authentication/pull/51))
 
 ### 3.22.0 (26 December 2026)
 
